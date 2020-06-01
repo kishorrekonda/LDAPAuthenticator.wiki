@@ -1,8 +1,8 @@
-# **LDAP Authenticator utility written in java**
+## **LDAP Authenticator utility written in java**
 
 ### **Description**
 
-Motive behind creating this utility is to simplify troubleshooting of LDAP integration/authentication issues within IBM Sterling B2B Integrator (B2Bi) product.
+Idea behind creating this utility is to simplify troubleshooting of LDAP integration/authentication issues within IBM Sterling B2B Integrator (B2Bi) product.
 Here is the documentation link how LDAP server is integrated with B2Bi - 
 https://www.ibm.com/support/knowledgecenter/en/SS3JSW_5.2.0/com.ibm.help.security.doc/SI_LDAPinSI.html
 
