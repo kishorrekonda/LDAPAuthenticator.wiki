@@ -79,7 +79,7 @@ Following are the properties to be configured inside properties file being passe
     </tr>
     <tr>
     <td>LDAP_KEY_STORE_PASS</td>
-    <td>>Password that allows access to LDAP_KEY_STORE. <br>Required if LDAP_KEY_STORE is specified</td>
+    <td>Password that allows access to LDAP_KEY_STORE. <br>Required if LDAP_KEY_STORE is specified</td>
   </tr>
     </tr>
     <tr>
@@ -89,7 +89,7 @@ Following are the properties to be configured inside properties file being passe
     </tr>
     <tr>
     <td>LDAP_TLS_VERSION</td>
-    <td>Specify which TLS protocol. Values values are TLSv1, TLSv1.1, TLSv1.2 or combination of these such as TLSv1-TLSv1.2. Default is TLSv1.2<br>It is used if LDAP_IS_SECURE=Yes</td>
+    <td>Specify TLS protocol to be used. Valid values are TLSv1, TLSv1.1, TLSv1.2 or their combination such as TLSv1-TLSv1.2. Default is TLSv1.2<br>It is used if LDAP_IS_SECURE=Yes</td>
   </tr>
     </tr>
     <tr>
