@@ -9,9 +9,11 @@ https://www.ibm.com/support/knowledgecenter/en/SS3JSW_5.2.0/com.ibm.help.securit
 This utility should work with any LDAP Server. I tested with OpenLDAP and Active Directory.
 
 It works in 3 stages -
-1. Connects to LDAP Server over host and port. Then gets access to LDAP tree by authenticating through LDAP BIND admin  credentials
-2. Search for login user, through search filter such as (uid=\<userid\>), under search root.
-3. Once login user is found as valid authorized user, moves onto authentication of login user. Where user will be prompted to enter login password.
+  1. Connects to LDAP Server over host and port. Then gets access to LDAP tree by authenticating through LDAP BIND 
+     admin credentials
+  2. Search for login user, through search filter such as (uid=\<userid\>), under search root.
+  3. Once login user is found as valid authorized user, moves onto authentication of login user. Where user will be  
+     prompted to enter login password.
 
 ### **Download utility from here -** 
 * [LDAPAuthenticator.zip](https://github.com/kishorrekonda/LDAPAuthenticator/blob/master/LDAPAuthenticator.zip)
@@ -57,4 +59,33 @@ _SEARCH_CONTROL_COUNT_LIMIT = [number-of-records-from-ldap-root-search]_
 _SEARCH_CONTROL_TIME_LIMIT = [time-out-in-milli-sec]_
 
 ### **Documentation of input properties**
-
+ <table>
+  <tr>
+    <th>Property</th>
+    <th>Value</th>
+  </tr>
+  <tr>
+    <td>LDAP_SERVER_HOST</td>
+    <td>$100</td>
+  </tr>
+  <tr>
+    <td>January</td>
+    <td>$100</td>
+  </tr
+  <tr>
+    <td>January</td>
+    <td>$100</td>
+  </tr>
+  <tr>
+    <td>January</td>
+    <td>$100</td>
+  </tr>
+  <tr>
+    <td>January</td>
+    <td>$100</td>
+  </tr>
+  <tr>
+    <td>January</td>
+    <td>$100</td>
+  </tr>
+</table> 
