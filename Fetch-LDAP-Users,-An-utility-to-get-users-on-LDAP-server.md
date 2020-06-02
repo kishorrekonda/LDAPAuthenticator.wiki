@@ -92,3 +92,53 @@ _jdk/bin/java -jar ListLDAPUsers.jar  [location-of-properties-file]_
   </tr>
 </table> 
 <br>
+
+Sample Execution
+
+/opt/apps/GIS_INSTALLS/kishore/5263x_DB2_18700/install/jdk/bin/java -cp ListLDAPUsers.jar ListLDAPUsers ldapuserlist.properties
+#########
+Reading property file..
+Input configuration: {SEARCH_CONTROL_TIME_LIMIT=5000, LDAP_BIND_PASSWORD=secret, SEARCH_CONTROL_COUNT_LIMIT=5, LDAP_SEARCH_ROOT=ou=HappyTuesday,dc=maxcrc,dc=com, LDAP_SERVER_HOST=b2b-mars, LDAP_IS_SECURE=Yes, LDAP_SSL_DEBUG=No , LDAP_BIND_PRINCIPAL=cn=Manager,dc=maxcrc,dc=com, LDAP_TRUST_STORE=/opt/apps/GIS_INSTALLS/kishore/TestJava/LDAP/LDAP_TrustStore.jks, LDAP_SEARCH_FILTER=(sn=*), LDAP_TRUST_STORE_PASS=password, LDAP_SERVER_PORT=636, LDAP_TLS_VERSION=TLSv1.2}
+Reading property file complete.
+########
+Making LDAP connection by service user...
+SSL/TLS enabled connection
+{java.naming.provider.url=ldap://b2b-mars:636, java.naming.factory.initial=com.sun.jndi.ldap.LdapCtxFactory, java.naming.security.principal=cn=Manager,dc=maxcrc,dc=com, java.naming.security.authentication=simple, java.naming.security.credentials=secret, java.naming.security.protocol=ssl, java.naming.ldap.factory.socket=LDAPTLSVersionController, com.sun.jndi.ldap.read.timeout=5000}
+Found internal config file /com/sterlingcommerce/security/jcae/provider.txt, loading it now!
+Done loading it.
+********* This LDAP Client utility supports TLSv1,TLSv1.1,TLSv1.2 **********
+Client is currently configured to use protocols: [TLSv1.2]
+TLS Alias name: TLSv1.2
+TLSVersionController obtained TLS configuration :  tlsAlias=TLSv1.2 tlsVersions=[TLSv1.2]
+Successful connection
+#########
+Searching for user record on LDAP server....
+Search Filter : (sn=*)
+-------------------------------------
+1)
+User Distinguished Name: cn=aa_ldap1,ou=HappyTuesday,dc=maxcrc,dc=com
+User Name: cn=aa_ldap1
+Attributes: {userpassword=userPassword: [B@de0b4cbc, uid=uid: aa_ldap1, objectclass=objectClass: person, top, uidObject, sn=sn: 23456, cn=cn: aa_ldap1}
+-------------------------------------
+2)
+User Distinguished Name: cn=fbocinec,ou=HappyTuesday,dc=maxcrc,dc=com
+User Name: cn=fbocinec
+Attributes: {userpassword=userPassword: [B@351b20ab, uid=uid: fbocinec, objectclass=objectClass: person, top, uidObject, sn=sn: myserial, cn=cn: fbocinec}
+-------------------------------------
+3)
+User Distinguished Name: cn=ggriffith,ou=HappyTuesday,dc=maxcrc,dc=com
+User Name: cn=ggriffith
+Attributes: {userpassword=userPassword: [B@50d25d65, uid=uid: ggriffith, objectclass=objectClass: person, top, uidObject, sn=sn: 123457, cn=cn: ggriffith}
+-------------------------------------
+4)
+User Distinguished Name: cn=kishore,ou=HappyTuesday,dc=maxcrc,dc=com
+User Name: cn=kishore
+Attributes: {userpassword=userPassword: [B@de8a1be5, uid=uid: kishore, objectclass=objectClass: person, top, uidObject, sn=sn: 123123123, cn=cn: kishore}
+-------------------------------------
+5)
+User Distinguished Name: cn=PaulB,ou=HappyTuesday,dc=maxcrc,dc=com
+User Name: cn=PaulB
+Attributes: {userpassword=userPassword: [B@57eddb22, uid=uid: PaulB, objectclass=objectClass: uidObject, person, top, sn=sn: 987654, cn=cn: PaulB}
+
+
+More user records matched to filter (sn=*). But output is limited to 5 records based on SEARCH_CONTROL_COUNT_LIMIT property
