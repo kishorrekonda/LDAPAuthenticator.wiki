@@ -1,4 +1,4 @@
-## **LDAP Authenticator utility written in java**
+## **LDAP Authenticator 
 
 ### **Description**
 
@@ -23,13 +23,13 @@ There are 3 stages in the way it works.
   * Allows to capture java ssl traces.
   * Supports multiple security protocols - TLSv1, TLSv1.1 and TLSv1.2.
   * Supports complex search filters for user search under search root.
-  * Able to list attributes associated with username being searched for.
+  * Does list attributes associated with username being authenticated.
 
-Should work with any LDAP Server. Successfully tested with OpenLDAP and Active Directory. 
+Work with any LDAP Server. Successfully tested with OpenLDAP and Active Directory. 
 
 ### **Download** 
 * [LDAPAuthenticator.zip](https://github.com/kishorrekonda/LDAPAuthenticator/blob/master/LDAPAuthenticator.zip)
-* 
+* [readme](https://github.com/kishorrekonda/LDAPAuthenticator/blob/master/ldapauthenticator-readme.txt)
 
 ### Usage
 Extract LDAPAuthenticator.zip to get LDAPAuthenticator.jar and sample input file. You would have to replace sample values for all the properties with real values received from your LDAP server before executing following command.
