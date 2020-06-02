@@ -8,11 +8,11 @@ What does this this tool offer?
   *  Supports complex search filters for user search under search root.
   *  Able to list attributes associated with username being searched for.
 
-Should work with any LDAP Server. Successfully tested with OpenLDAP and Active Directory.
+Works with any LDAP Server. Successfully tested with OpenLDAP and Active Directory.
 
 ### **Download** 
-* 
-* 
+  * [ListLDAPUsers.zip](https://github.com/kishorrekonda/LDAPAuthenticator/blob/master/FetchLDAPUsers.zip)
+  * [readme](https://github.com/kishorrekonda/LDAPAuthenticator/blob/master/ldap-listusers-readme.txt)
 
 ### Usage
 Extract ListLDAPUsers.zip to get ListLDAPUsers.jar and sample input file. You would have to replace sample values for all the properties with real values received from your LDAP server before executing following command.
