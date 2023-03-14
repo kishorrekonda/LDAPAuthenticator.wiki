@@ -9,18 +9,10 @@ Few challenges to troubleshoot MQ connectivity issues arise when B2Bi being JMS 
   * To test various combinations of MQ configurations require application restart.[Here is documentation](https://www.ibm.com/docs/en/b2b-integrator/6.1.2?topic=checklist-properties-messaging-queues) to list of mq properties that B2B use
   * logs spread among multiple log files both in ASI and AC logs.
 
-### How does this work?
-There are 3 stages in the way it works.
-  1. Connects to LDAP Server over host and port. Then gets access to LDAP tree by authenticating through LDAP BIND 
-     admin credentials.
-  2. Search for login user, through search filter such as (uid=\<userid\>), under search root.
-  3. Once login user is found as valid authorized user, goes onto authentication of the same user by user's DN 
-     (Distinguished Name). This is where user would be prompted to enter password.
-
 ### What does this this tool offer?
   * It works like any typical java based JMS client built using MQ classes for JMS.
-  * Helps validating connection to IBM MQ.
-  * Allows to test production and consumption of messages to MQ queue.
+  * Helps validating connection to IBM MQ with configuration in hand.
+  * Allows to test production and consumption of messages to/from MQ queue.
 
 ### **Download** 
 
