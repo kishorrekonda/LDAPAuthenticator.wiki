@@ -86,22 +86,20 @@ _Authenticaion enabled<br>_
 _Connection obtained<br>_
 _Session created<br>_
 _Got queue handle to KK.Queue<br>_
-_########_
+_########_<br><br>
 _Would you like to test produce/consume a sample message on queue 'KK.Queue' ? (Y/N): y<br><br>_
 
 _producer ready<br>_
 __connection started<br>_
 _Enter message :<br>_
 _First Test!!<br>_
-_>>> Sent message<br><br>_
-
+_>>> Sent message<br>_
 _closed connection<br><br>_
 
 _Authenticaion enabled<br>_
 _Connection obtained<br>_
 _Session created<br>_
 _Got queue handle to KK.Queue<br><br>_
-
 _Async consumer ready : b2b.asi-ac.async.receiver<br>_
 _waiting for messages (5 seconds)<br>_
 _<<< b2b.asi-ac.async.receiver received : First Test!!<br>_
