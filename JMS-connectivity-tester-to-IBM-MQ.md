@@ -25,7 +25,7 @@ There are 3 stages in the way it works.
 ### **Download** 
 
 
-## **Prerequisite** 
+### **Prerequisite** 
 Ensure you have access to list of mq client jars from B2Bi install under <b2b_install_home>/jar/mqseries/x_x_x_x folder
 _com.ibm.mqjms.jar  
 com.ibm.mq.headers.jar  
