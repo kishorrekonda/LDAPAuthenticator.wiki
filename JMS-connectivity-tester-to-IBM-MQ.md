@@ -43,7 +43,7 @@ _jdk/bin/java -classpath jms.custom.connector.jar:com.ibm.mqjms.jar JMSTester4MQ
 Note - If you are using this tool for B2Bi product, prefer to use jdk under <b2b_install_home> 
 <br>_e.g., <b2b_install_home>/jdk/bin/java -cp jms.custom.connector.jar:<b2b_install_home>/jar/mqseries/9_2_0_7/com.ibm.mqjms.jar JMSTester4MQ [location-of-properties-file]_
 
-### Documentation of input properties
+#### Documentation of input properties
  <table>
   <tr>
     <th>Property<br><br><i>*Required</i></th>
