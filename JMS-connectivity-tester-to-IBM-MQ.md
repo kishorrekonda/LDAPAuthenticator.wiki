@@ -59,7 +59,7 @@ Note - If you are using this tool for B2Bi product, prefer to use jdk under <b2b
   </tr
   <tr>
     <td>JMS_CONN_NAME_LIST</td>
-    <td>it is required if JMS_HOST and JMS_PORT are missing.<br> syntax for this property looks _host(port)_</td>
+    <td>It is required if JMS_HOST and JMS_PORT are missing.<br> syntax for this property looks _host(port)_</td>
   </tr>
   <tr>
     <td>JMS_USER*</td>
@@ -81,7 +81,7 @@ Note - If you are using this tool for B2Bi product, prefer to use jdk under <b2b
 <br>
 
 ### Sample execution of tool:
-_jdk/bin/java -classpath jms.custom.connector.jar:com.ibm.mqjms.jar JMSTester4MQ jms_iwfcqueue.properties_
+_jdk/bin/java -classpath jms.custom.connector.jar:com.ibm.mqjms.jar JMSTester4MQ jms_iwfcqueue.properties_<br><br>
 _#########_
 _loading inputs.._
 _Input configuration: {JMS_PASSWORD=hidden, JMS_USER=kkishore, JMS_PORT=1414, JMS_QUEUE=KK.Queue, JMS_CONN_NAME_LIST=mq-host(1414), JMS_CHANNEL=KK4AC.SVR.CONN, JMS_HOST=mq-host}<br>_
