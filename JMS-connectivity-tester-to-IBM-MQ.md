@@ -71,7 +71,7 @@ Note - If you are using this tool for B2Bi product, prefer to use jdk under <b2b
   </tr>
   <tr>
     <td>JMS_CONNFACT_IMPL*</td>
-    <td>com.ibm.mq.jms.MQQueueConnectionFactory<br>NOTE - Ensure this is set to _com.ibm.mq.jms.MQQueueConnectionFactory_</td>
+    <td>com.ibm.mq.jms.MQQueueConnectionFactory<br>NOTE - Ensure this is set to com.ibm.mq.jms.MQQueueConnectionFactory</td>
   </tr>
 </table> 
 <br>
