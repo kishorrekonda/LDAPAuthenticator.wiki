@@ -69,6 +69,10 @@ Note - If you are using this tool for B2Bi product, prefer to use jdk under <b2b
     <td>JMS_QUEUE*</td>
     <td>name of test queue</td>
   </tr>
+  <tr>
+    <td>JMS_CONNFACT_IMPL*</td>
+    <td>com.ibm.mq.jms.MQQueueConnectionFactory<br>NOTE - Ensure this is set to _com.ibm.mq.jms.MQQueueConnectionFactory_</td>
+  </tr>
 </table> 
 <br>
 
@@ -76,8 +80,8 @@ Note - If you are using this tool for B2Bi product, prefer to use jdk under <b2b
 **_jdk/bin/java -classpath jms.custom.connector.jar:com.ibm.mqjms.jar JMSTester4MQ jms_iwfcqueue.properties_<br><br>**
 _#########_<br>
 _loading inputs.._<br>
-_Input configuration: {JMS_PASSWORD=hidden, JMS_USER=kkishore, JMS_PORT=1414, JMS_QUEUE=KK.Queue, JMS_CONN_NAME_LIST=mq-host(1414), JMS_CHANNEL=KK4AC.SVR.CONN, JMS_HOST=mq-host}<br>_
-_Reading property file complete.<br><br>_
+_Input configuration: {JMS_PASSWORD=hidden, JMS_USER=kkishore, JMS_PORT=1414, JMS_QUEUE=KK.Queue, JMS_CONN_NAME_LIST=mq-host(1414), JMS_CHANNEL=KK4AC.SVR.CONN, JMS_HOST=mq-host, JMS_CONNFACT_IMPL=com.ibm.mq.jms.MQQueueConnectionFactory}<br>_
+_Done reading properties.<br><br>_
 _MQ Environment on Client side IBM MQ classes for Java v9.2.0.7<br>_
 _Creating Connection Factory using host/port<br>_
 _Connection Factory got created<br><br>_
