@@ -15,7 +15,7 @@ Few challenges to troubleshoot MQ connectivity issues arise when B2Bi being JMS 
   * Allows to test production and consumption of messages to/from MQ queue.
 
 ### **Download** 
-
+[jmsmq-client-tool.zip](https://github.com/kishorrekonda/LDAPAuthenticator/blob/master/jmsmq-client-tool.zip)
 
 ### **Prerequisite** 
 Ensure you have access to list of mq client jars from B2Bi install under <b2b_install_home>/jar/mqseries/x_x_x_x folder
